@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Final Information Systems Student
+Information Systems Graduate
 ----------------------------------
 - I am interested in machine learning and data engineering 📖
 - I'm based in Singapore 🇸🇬
