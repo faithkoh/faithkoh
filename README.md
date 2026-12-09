@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 Information Systems Graduate / Data Platform Engineer
 ----------------------------------
-- Currently exploring various interesting projects, especially projects including AI and UI/UX 📖
+- Currently exploring various interesting projects, especially projects involving AI and UI/UX 📖
 - I'm based in Singapore 🇸🇬
 - You can contact me at faithkoh.2022@scis.smu.edu.sg 📨
 
